@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz Natal, Lívia!</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Figtree:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cam">
+  <canvas id="cena"></canvas>
+  <div id="stage"><div id="world"><img id="arvore" alt="Árvore de Natal" src="assets/arvore.webp"></div></div>
+</div>
+
+<header>
+  <p class="kicker">Árvore de Natal do casal</p>
+  <h2 class="script"></h2>
+  <div id="tempo"></div>
+  <p id="natais"></p>
+</header>
+<footer><div id="progresso"></div></footer>
+
+<div id="intro">
+  <img id="capa" alt="Feliz Natal, Ronan e Lívia" src="assets/capa.jpeg">
+  <div id="capa-cel">
+    <p class="kicker">Árvore de Natal do casal</p>
+    <h1 class="script">Feliz Natal</h1>
+    <h4>Ronan e Lívia</h4>
+    <canvas id="mini"></canvas>
+  </div>
+  <p class="piada">Lívia Guerra, você foi oficialmente selecionada como a pessoa mais especial da minha vida. Sem devolução, sem troca e sem reclamação no SAC.</p>
+  <button class="botao" id="entrar">Abrir meu presente 🎁</button>
+</div>
+
+<div id="modal">
+  <div class="card">
+    <div class="foto" id="m-foto"></div>
+    <h3 class="script" id="m-title"></h3>
+    <p id="m-text"></p>
+    <div id="m-extra"></div>
+    <button class="botao" id="voltar">Voltar pra árvore</button>
+  </div>
+</div>
+<button id="som">🎵 Tocar música</button>
+<canvas id="fx"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
