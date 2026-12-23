@@ -29,7 +29,7 @@ const bolas=[
   "y": 520,
   "img": "fotos/gif1.gif",
   "t": "Cada lugar guarda uma história",
-  "d": "[ESCREVA: o que cada lugar significa para vocês]",
+  "d": "Não vou esquecer de você nadando naquele lago bem no meio da cidade, do nosso passeio pela Rua do Lazer, da nossa ida à igreja conhecendo coisas novas, da nossa pizza quadrada e, claro, daquelas mentiras que eu contei para o corretor. 😂 Foram momentos muito especiais e que renderam ótimas memórias. Sempre que lembrar de Pirenópolis, vou lembrar de tudo isso e de como foi bom viver cada experiência ao seu lado",
   "fotos": [
    "fotos/lugar1.jpg",
    "fotos/lugar2.jpg",
@@ -41,14 +41,14 @@ const bolas=[
   "y": 518,
   "img": "fotos/foto5.jpg",
   "t": "Algo que quero que você saiba",
-  "d": "Existem sentimentos que às vezes são difíceis de explicar. Mas, se existe uma coisa que eu quero que você saiba, é que sua presença faz diferença na minha vida. Talvez eu nem sempre consiga demonstrar tudo da maneira que gostaria, mas isso não diminui o quanto você significa para mim."
+  "d": "Pirenópolis, a chácara e o cinema... Cada um desses lugares guarda um pedacinho da nossa história. Seja você nadando naquele lago no meio da cidade, nossos passeios pela Rua do Lazer, a pizza quadrada e as histórias com o corretor, ou nossas conversas intermináveis na beira da piscina, acompanhadas pelo som da chuva. E como esquecer nossas idas ao cinema, sempre com aquele BK de companhia? São lugares que talvez pareçam comuns para outras pessoas, mas que, para nós, carregam momentos, risadas e lembranças que quero guardar para sempre. E espero que ainda possamos voltar a todos eles muitas e muitas vezes, criando novas histórias juntos."
  },
  {
   "x": 550,
   "y": 549,
   "img": "fotos/foto6.jpg",
   "t": "Todas as nossas primeiras vezes",
-  "d": "[ESCREVA: primeiras vezes reais de vocês]",
+  "d": "E como não lembrar de tantos momentos que marcaram o começo da nossa história? Nosso primeiro beijo no Show Bar, acompanhado daquela pergunta que nunca vou esquecer. Nosso primeiro rodízio no JPS Pizza, que virou nosso favorito por um bom tempo (e que talvez tenhamos frequentado até demais 😂). A Dom Pedrito, onde te falei 'eu te amo' pela primeira vez e descobrimos que a baiana de chocolate é a melhor combinação que existe. E o Passeio das Águas, que guarda tantas lembranças, desde nossos primeiros filhos até o dia em que você me deu nossa primeira aliança. Foram tantas primeiras vezes especiais, e o melhor de tudo é saber que, mesmo depois de tantas delas, ainda temos muitas outras para viver.",
   "fotos": [
    "fotos/primeira1.jpg",
    "fotos/primeira2.jpg",
@@ -119,11 +119,11 @@ const presentes=[
   "t": "Coisas que fazem você ser você",
   "d": "Talvez você nem perceba, mas são justamente essas pequenas coisas que fazem você ser tão especial para mim.",
   "lista": [
-   "[ESCREVA: seu sorriso]",
-   "[ESCREVA: seu jeito de falar]",
-   "[ESCREVA: uma mania]",
-   "[ESCREVA: sua personalidade]",
-   "[ESCREVA: como demonstra carinho]"
+    "Seu sorriso lindo e apaixonante.",
+    "Seu jeitinho meigo de falar e toda a sua educação.",
+    "O jeito que você me olha, uma das coisas que eu mais amo.",
+    "Seu jeito tão amável e esse coração enorme que faz seus alunos te amarem tanto.",
+    "Seus beijinhos a todo momento. Afinal, você é a pessoa mais beijoqueira do mundo!"
   ]
  },
  {
@@ -519,7 +519,7 @@ function final(){
   const b=d.querySelector('.botao');
   b.onclick=()=>{b.hidden=true;$('caixa').classList.add('abre');somPresente();
     setTimeout(()=>{if(!$('caixa'))return;somEstrela();explodir(innerWidth/2,innerHeight/2,130,['✦','❤']);prog.fim=true;salvar();acender();
-      const c=tela('<div class="papel"><h3>Para a pessoa que eu quero encontrar em todos os meus Natais.</h3><img src="fotos/final.jpg" alt="" style="max-width:100%" onerror="this.remove()"><p style="white-space:pre-line">'+CARTA+'</p></div><p><b>FIM DOS PRESENTES. MAS NUNCA DA NOSSA HISTÓRIA.</b></p><button class="botao">PARA FINALIZAR COM CHAVE DE OURO ✨</button>');
+      const c=tela('<div class="papel"><h3>Para a pessoa que eu quero encontrar em todos os meus Natais.</h3><video src="fotos/final.mp4" controls autoplay playsinline style="max-width:100%;max-height:60vh" onplay="abaixar(true)" onpause="abaixar(false)" onended="abaixar(false)" onerror="this.remove()"></video><p style="white-space:pre-line">'+CARTA+'</p></div><p><b>FIM DOS PRESENTES. MAS NUNCA DA NOSSA HISTÓRIA.</b></p><button class="botao">PARA FINALIZAR COM CHAVE DE OURO ✨</button>');
       c.querySelector('.botao').onclick=ventinho},2600)};
 }
 function recomecar(){
@@ -531,7 +531,7 @@ function ventinho(){
   const d=tela('<h3>Lembra que eu falei que ia te dar um presente útil?</h3><p>Útil. Muito útil. Útil mesmo.</p><button class="botao">VER O PRESENTE ÚTIL 🎁</button>');
   const b=d.querySelector('.botao');
   b.onclick=()=>{somEstrela();
-    const c=tela('<h3>Já que eu não posso trazer o inverno pra você...</h3><div id="vent"><i></i></div><h3>...pelo menos eu levo um ventinho. 💨</h3><p>Sim, meu amor: é um ventilador. Pode não ser o presente mais romântico do mundo, mas ninguém pode dizer que eu não avisei que era útil.<br><br>Este site é o meu carinho. O ventilador é pro calor. Feliz Natal! ❤️</p><button class="botao">VOLTAR PARA NOSSA ÁRVORE</button>');
+    const c=tela('<h3>Já que eu não posso trazer o inverno pra você...</h3><div id="vent"><i></i></div><h3>...pelo menos eu levo um ventinho. 💨</h3><button class="botao">VOLTAR PARA NOSSA ÁRVORE</button>');
     c.querySelector('.botao').onclick=sair;explodir(innerWidth/2,innerHeight/2,80,['💨','❄','❤'])};
 }
 function acender(){world.querySelectorAll('.ball').forEach(b=>b.classList.add('acesa'))}
