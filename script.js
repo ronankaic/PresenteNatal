@@ -89,10 +89,10 @@ const bolas=[
   "t": "Três desejos que tenho para nossa história",
   "d": "Toque em cada estrela. Espero que um dia possamos voltar aqui e perceber quantos desses desejos já realizamos.",
   "estrelas": [
-   "[ESCREVA: um sonho]",
-   "[ESCREVA: uma experiência]",
-   "[ESCREVA: uma tradição]"
-  ]
+    "Construir nossa estabilidade financeira, ter o alicerce da nossa casa e conquistar a tranquilidade de poder realizar tudo aquilo que sonhamos juntos. Quero que a gente tenha condições de viver nossos planos e aproveitar tudo o que a vida tem para nos oferecer.",
+    "Viver novas experiências ao seu lado, conhecer lugares diferentes, fazer novas viagens e descobrir coisas juntos. Quero muito que a gente faça trilhas, por exemplo, algo que ainda não tivemos a oportunidade de experimentar, mas que tenho muita vontade de viver contigo.",
+  
+    "Quero muito que você passe no processo da escola espírita, conquiste um salário melhor e encontre novas crianças para amar e ensinar, porque sei o quanto você é uma professora especial.\n\nQuero que nós dois continuemos estudando, conquistando nossas aprovações em concursos e crescendo profissionalmente. Que consigamos quitar nosso apartamento, conquistar nossa casa e nossos carros e, principalmente, alcançar a tranquilidade financeira para aproveitar a vida sem tantas preocupações."  ]
  }
 ];
 const presentes=[
@@ -436,16 +436,17 @@ const n=neve.getContext('2d'),flocos=Array.from({length:70},()=>({x:Math.random(
 /* ============ ETAPAS NOVAS ============ */
 const AUDIO='audio/mensagem-ronan.mp3';
 const ENVELOPES=[
-['Um sonho','Existe um sonho que quero realizar com você. Quero que a gente continue construindo planos, descobrindo coisas novas e encontrando motivos para comemorar. Não importa se são grandes conquistas ou pequenas realizações. Quero poder compartilhar essas experiências ao seu lado.<br><b>[ESCREVA: o sonho]</b>'],
-['Um lugar','Existem tantos lugares que ainda quero conhecer com você. Quero descobrir novos cenários, tirar fotografias, experimentar coisas diferentes e, principalmente, criar lembranças que um dia poderemos revisitar.<br><b>[ESCREVA: o destino]</b>'],
-['Uma tradição','Quero que a gente construa pequenas tradições. Coisas que talvez pareçam simples para outras pessoas, mas que tenham um significado enorme para nós. Algo que, quando chegar determinada época do ano, faça a gente pensar: está na hora de viver mais uma das nossas tradições.<br><b>[ESCREVA: a tradição]</b>']];
+['Um sonho','Construir nossa estabilidade financeira, ter nosso cantinho e conquistar tudo aquilo que sonhamos. Quero que nossa casa seja nosso alicerce e que nunca nos faltem motivos para comemorar cada conquista. ❤️'],
+['Um lugar','Quero conhecer muitos lugares com você, fazer novas viagens, descobrir novos cenários e até realizar aquela vontade de fazer trilhas juntos. Ainda temos muitos destinos e aventuras pela frente!'],
+['Uma tradição','Nossa famosa pizzazinha de baiana apimentada com borda de chocolate! 😂❤️ Uma das melhores descobertas que fizemos juntos e uma tradição que faço questão de manter por muitos e muitos anos.']
+];
 const CARTA=`Lívia,
 
 Se eu pudesse colocar em uma caixa tudo o que vivemos, provavelmente ela não seria grande o suficiente.
 
 Porque existem coisas que não cabem em fotografias, vídeos ou palavras.
 
-Existem momentos que ficaram guardados em mim, detalhes que talvez você nem lembre, mas que continuam tendo um significado enorme.
+Existem momentos que ficaram guardados em mim, detalhes que talvez você nem lembre, mas que continuam tendo um significado enorme. Desde nossas primeiras experiências, nossos passeios, nossas viagens, nossas conversas intermináveis e até nossas pequenas tradições, tudo isso faz parte de uma história que tenho muito orgulho de construir com você.
 
 Este presente foi uma tentativa de reunir um pouquinho de tudo isso.
 
@@ -455,11 +456,15 @@ Mas existe uma coisa que eu gostaria de deixar clara: o melhor presente não est
 
 Está em tudo o que ainda podemos viver.
 
-Nas próximas fotografias que vamos tirar, nas próximas viagens, nas conversas intermináveis, nas risadas inesperadas e até nos dias comuns que, de alguma forma, acabam se tornando especiais.
+Nos sonhos que queremos realizar, na estabilidade que queremos conquistar, no nosso lar que construímos juntos, nas próximas fotografias que vamos tirar, nas viagens que ainda faremos, nas trilhas que ainda vamos conhecer e nas conversas intermináveis. Está também nos dias comuns, na nossa rotina e em todos aqueles pequenos momentos que, de alguma forma, acabam se tornando especiais quando estamos juntos.
+
+Eu quero continuar descobrindo coisas novas com você, acompanhando suas conquistas, realizando nossos planos e construindo uma vida da qual possamos nos orgulhar. Não sei quantas histórias ainda temos para escrever, mas espero que sejam muitas!
 
 Eu não queria apenas te desejar um Feliz Natal.
 
 Queria te lembrar que, entre tantas coisas boas que a vida poderia me proporcionar, conhecer você foi uma das mais bonitas.
+
+Obrigado por fazer parte da minha vida e por me permitir fazer parte da sua.
 
 Que este seja mais um Natal da nossa história.
 
