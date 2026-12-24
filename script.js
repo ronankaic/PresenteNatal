@@ -438,7 +438,7 @@ const AUDIO='audio/mensagem-ronan.mp3';
 const ENVELOPES=[
 ['Um sonho','Construir nossa estabilidade financeira, ter nosso cantinho e conquistar tudo aquilo que sonhamos. Quero que nossa casa seja nosso alicerce e que nunca nos faltem motivos para comemorar cada conquista. ❤️'],
 ['Um lugar','Quero conhecer muitos lugares com você, fazer novas viagens, descobrir novos cenários e até realizar aquela vontade de fazer trilhas juntos. Ainda temos muitos destinos e aventuras pela frente!'],
-['Uma tradição','Nossa famosa pizzazinha de baiana apimentada com borda de chocolate! 😂❤️ Uma das melhores descobertas que fizemos juntos e uma tradição que faço questão de manter por muitos e muitos anos.']
+['Uma tradição','Nossa famosa pizza de baiana apimentada com borda de chocolate! 😂❤️ Uma das melhores descobertas que fizemos juntos e uma tradição que faço questão de manter por muitos e muitos anos.']
 ];
 const CARTA=`Lívia,
 
